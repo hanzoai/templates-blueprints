@@ -14446,6 +14446,22 @@
     ]
   },
   {
+    "id": "sitewatcher",
+    "name": "SiteWatcher",
+    "version": "0.4.0",
+    "description": "SiteWatcher tracks website uptime, response times, TLS certificates, and domain expiration. It includes a private dashboard and shareable status pages.",
+    "logo": "sitewatcher.svg",
+    "links": {
+      "github": "https://github.com/NikKurkov/sitewatcher",
+      "website": "https://monitoring.kurkov.dev/demo",
+      "docs": "https://github.com/NikKurkov/sitewatcher/blob/main/docs/usage.en.md"
+    },
+    "tags": [
+      "monitoring"
+    ],
+    "newConfig": true
+  },
+  {
     "id": "siyuan",
     "name": "siyuan",
     "description": "A privacy-first, self-hosted, fully open source personal knowledge management software, written in typescript and golang.",

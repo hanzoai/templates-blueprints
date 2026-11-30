@@ -1,0 +1,10 @@
+[variables]
+main_domain = "${domain}"
+
+[config]
+env = ["SITEWATCHER_HOST=${main_domain}"]
+
+[[config.domains]]
+serviceName = "sitewatcher"
+port = 8080
+host = "${main_domain}"
