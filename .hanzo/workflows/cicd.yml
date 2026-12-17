@@ -11,7 +11,7 @@ on:
 
 jobs:
   notice:
-    runs-on: ubuntu-latest
+    runs-on: linux-amd64
     steps:
       - name: Native pipeline notice
         run: echo "native pipeline is .hanzo/workflows/deploy.yml; GitHub is a mirror"
